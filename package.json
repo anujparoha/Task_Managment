@@ -1,0 +1,20 @@
+{
+  "name": "mern-ticket-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack MERN Ticket System covering every layer: MongoDB/Mongoose, Express API, and React UI with full CRUD.",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n \"API,WEB\" -c \"cyan,green\" \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "dev:memory": "concurrently -n \"API,WEB\" -c \"cyan,green\" \"npm --prefix server run dev:memory\" \"npm --prefix client run dev\"",
+    "server": "npm --prefix server start",
+    "client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "test": "npm --prefix server test",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
